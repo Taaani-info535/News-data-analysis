@@ -1,0 +1,54 @@
+{
+  "stage": "pre",
+  "horizon_s": 14400,
+  "n_samples": 1016,
+  "status": "VALIDATED",
+  "reason": "",
+  "model_version": "2026-11-29-n1016",
+  "n_trainval": 778,
+  "n_test": 224,
+  "test_start": 1795024800,
+  "chosen_model": "random_forest",
+  "candidates": {
+    "logreg": {
+      "oof_brier": 1.0389800298407283,
+      "oof_baseline_brier": 0.6721913195742647,
+      "oof_logloss": 2.210829689963608,
+      "n_oof": 473
+    },
+    "random_forest": {
+      "oof_brier": 0.6843300361585539,
+      "oof_baseline_brier": 0.6721913195742647,
+      "oof_logloss": 1.1231311986397718,
+      "n_oof": 473
+    },
+    "grad_boosting": {
+      "oof_brier": 0.8174263432868485,
+      "oof_baseline_brier": 0.6721913195742647,
+      "oof_logloss": 1.4302996238996464,
+      "n_oof": 473
+    }
+  },
+  "test": {
+    "brier": 0.6262077668554402,
+    "brier_uncalibrated": 0.6934450313988382,
+    "baseline_brier": 0.6467302242040299,
+    "logloss": 1.040137365152956,
+    "ece": 0.07445593728764201,
+    "accuracy": 0.5223214285714286,
+    "baseline_accuracy": 0.5357142857142857,
+    "n": 224,
+    "brier_skill": 0.031732639948670927
+  },
+  "importance_top": {
+    "vol_pct": 0.06332194521297134,
+    "z4": 0.0452914337606208,
+    "z24": 0.0351458777636916,
+    "vol_ratio": 0.03304843382916134,
+    "hour_sin": 0.03140135294100377,
+    "fcst_vs_prev": 0.03095551185762176,
+    "hour_cos": 0.029035583738251398,
+    "z1": 0.026046053067043034
+  },
+  "columns_n": 68
+}

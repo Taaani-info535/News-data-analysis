@@ -1,0 +1,5640 @@
+{
+  "generated_at": 1796490559,
+  "note": "Directional filter only. Not a trade signal. UAMIS never trades.",
+  "validation": {
+    "15m": false,
+    "1h": false,
+    "4h": false,
+    "24h": true
+  },
+  "currency": {
+    "USD": {
+      "currency": "USD",
+      "score": 92.2,
+      "direction": "BULLISH",
+      "confidence": "LOW",
+      "reasons": [
+        "US10Y/US02Y +0.24pp over last 5 daily obs (daily, delayed data)"
+      ],
+      "strength_z": null,
+      "data_ts": null
+    },
+    "EUR": {
+      "currency": "EUR",
+      "score": 0.0,
+      "direction": "NEUTRAL",
+      "confidence": "n/a",
+      "reasons": [
+        "no recent released data / tone for this currency"
+      ],
+      "strength_z": null,
+      "data_ts": null
+    },
+    "GBP": {
+      "currency": "GBP",
+      "score": 0.0,
+      "direction": "NEUTRAL",
+      "confidence": "n/a",
+      "reasons": [
+        "no recent released data / tone for this currency"
+      ],
+      "strength_z": null,
+      "data_ts": null
+    },
+    "JPY": {
+      "currency": "JPY",
+      "score": 0.0,
+      "direction": "NEUTRAL",
+      "confidence": "n/a",
+      "reasons": [
+        "no recent released data / tone for this currency"
+      ],
+      "strength_z": null,
+      "data_ts": null
+    },
+    "CHF": {
+      "currency": "CHF",
+      "score": 0.0,
+      "direction": "NEUTRAL",
+      "confidence": "n/a",
+      "reasons": [
+        "no recent released data / tone for this currency"
+      ],
+      "strength_z": null,
+      "data_ts": null
+    },
+    "CAD": {
+      "currency": "CAD",
+      "score": 0.0,
+      "direction": "NEUTRAL",
+      "confidence": "n/a",
+      "reasons": [
+        "no recent released data / tone for this currency"
+      ],
+      "strength_z": null,
+      "data_ts": null
+    },
+    "AUD": {
+      "currency": "AUD",
+      "score": 0.0,
+      "direction": "NEUTRAL",
+      "confidence": "n/a",
+      "reasons": [
+        "no recent released data / tone for this currency"
+      ],
+      "strength_z": null,
+      "data_ts": null
+    },
+    "NZD": {
+      "currency": "NZD",
+      "score": 0.0,
+      "direction": "NEUTRAL",
+      "confidence": "n/a",
+      "reasons": [
+        "no recent released data / tone for this currency"
+      ],
+      "strength_z": null,
+      "data_ts": null
+    }
+  },
+  "recs": {
+    "XAUUSD": {
+      "900": {
+        "instrument": "XAUUSD",
+        "horizon_s": 900,
+        "direction": "NEUTRAL / WAIT",
+        "score": -6.6,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [
+          "US10Y/US02Y +0.24pp over last 5 daily obs (daily, delayed data)"
+        ],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796425198,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.05,
+        "group": "",
+        "kind": "metal",
+        "thr": null,
+        "vol_pct": 0.9774624373956594,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "rates": -0.922,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null
+        },
+        "horizon": "15m"
+      },
+      "3600": {
+        "instrument": "XAUUSD",
+        "horizon_s": 3600,
+        "direction": "NEUTRAL / WAIT",
+        "score": -13.2,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [
+          "US10Y/US02Y +0.24pp over last 5 daily obs (daily, delayed data)"
+        ],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796425198,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.1,
+        "group": "",
+        "kind": "metal",
+        "thr": null,
+        "vol_pct": 0.9774624373956594,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "rates": -0.922,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null
+        },
+        "horizon": "1h"
+      },
+      "14400": {
+        "instrument": "XAUUSD",
+        "horizon_s": 14400,
+        "direction": "NEUTRAL / WAIT",
+        "score": -15.8,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [
+          "US10Y/US02Y +0.24pp over last 5 daily obs (daily, delayed data)"
+        ],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796425198,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.12,
+        "group": "",
+        "kind": "metal",
+        "thr": null,
+        "vol_pct": 0.9774624373956594,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "rates": -0.922,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null
+        },
+        "horizon": "4h"
+      },
+      "86400": {
+        "instrument": "XAUUSD",
+        "horizon_s": 86400,
+        "direction": "NEUTRAL / WAIT",
+        "score": -19.8,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [
+          "US10Y/US02Y +0.24pp over last 5 daily obs (daily, delayed data)"
+        ],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796425198,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.15,
+        "group": "",
+        "kind": "metal",
+        "thr": null,
+        "vol_pct": 0.9774624373956594,
+        "validated": true,
+        "components": {
+          "macro": null,
+          "rates": -0.922,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null
+        },
+        "horizon": "24h"
+      }
+    },
+    "XAGUSD": {
+      "900": {
+        "instrument": "XAGUSD",
+        "horizon_s": 900,
+        "direction": "NEUTRAL / WAIT",
+        "score": -7.3,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [
+          "US10Y/US02Y +0.24pp over last 5 daily obs (daily, delayed data)"
+        ],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796425198,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.056,
+        "group": "",
+        "kind": "metal",
+        "thr": null,
+        "vol_pct": 0.9849119865884325,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "rates": -0.922,
+          "model": null,
+          "reaction": null,
+          "price": null
+        },
+        "horizon": "15m"
+      },
+      "3600": {
+        "instrument": "XAGUSD",
+        "horizon_s": 3600,
+        "direction": "NEUTRAL / WAIT",
+        "score": -14.6,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [
+          "US10Y/US02Y +0.24pp over last 5 daily obs (daily, delayed data)"
+        ],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796425198,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.111,
+        "group": "",
+        "kind": "metal",
+        "thr": null,
+        "vol_pct": 0.9849119865884325,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "rates": -0.922,
+          "model": null,
+          "reaction": null,
+          "price": null
+        },
+        "horizon": "1h"
+      },
+      "14400": {
+        "instrument": "XAGUSD",
+        "horizon_s": 14400,
+        "direction": "NEUTRAL / WAIT",
+        "score": -17.6,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [
+          "US10Y/US02Y +0.24pp over last 5 daily obs (daily, delayed data)"
+        ],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796425198,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.133,
+        "group": "",
+        "kind": "metal",
+        "thr": null,
+        "vol_pct": 0.9849119865884325,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "rates": -0.922,
+          "model": null,
+          "reaction": null,
+          "price": null
+        },
+        "horizon": "4h"
+      },
+      "86400": {
+        "instrument": "XAGUSD",
+        "horizon_s": 86400,
+        "direction": "NEUTRAL / WAIT",
+        "score": -21.5,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [
+          "US10Y/US02Y +0.24pp over last 5 daily obs (daily, delayed data)"
+        ],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796425198,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.163,
+        "group": "",
+        "kind": "metal",
+        "thr": null,
+        "vol_pct": 0.9849119865884325,
+        "validated": true,
+        "components": {
+          "macro": null,
+          "rates": -0.922,
+          "model": null,
+          "reaction": null,
+          "price": null
+        },
+        "horizon": "24h"
+      }
+    },
+    "DXY": {
+      "900": {
+        "instrument": "DXY",
+        "horizon_s": 900,
+        "direction": "NEUTRAL / WAIT",
+        "score": 7.3,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [
+          "US10Y/US02Y +0.24pp over last 5 daily obs (daily, delayed data)"
+        ],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796425199,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.056,
+        "group": "",
+        "kind": "dollar_index",
+        "thr": null,
+        "vol_pct": 0.8958837772397095,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "rates": 0.922,
+          "model": null,
+          "reaction": null,
+          "price": null
+        },
+        "horizon": "15m"
+      },
+      "3600": {
+        "instrument": "DXY",
+        "horizon_s": 3600,
+        "direction": "NEUTRAL / WAIT",
+        "score": 14.6,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [
+          "US10Y/US02Y +0.24pp over last 5 daily obs (daily, delayed data)"
+        ],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796425199,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.111,
+        "group": "",
+        "kind": "dollar_index",
+        "thr": null,
+        "vol_pct": 0.8958837772397095,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "rates": 0.922,
+          "model": null,
+          "reaction": null,
+          "price": null
+        },
+        "horizon": "1h"
+      },
+      "14400": {
+        "instrument": "DXY",
+        "horizon_s": 14400,
+        "direction": "NEUTRAL / WAIT",
+        "score": 17.6,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [
+          "US10Y/US02Y +0.24pp over last 5 daily obs (daily, delayed data)"
+        ],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796425199,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.133,
+        "group": "",
+        "kind": "dollar_index",
+        "thr": null,
+        "vol_pct": 0.8958837772397095,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "rates": 0.922,
+          "model": null,
+          "reaction": null,
+          "price": null
+        },
+        "horizon": "4h"
+      },
+      "86400": {
+        "instrument": "DXY",
+        "horizon_s": 86400,
+        "direction": "NEUTRAL / WAIT",
+        "score": 21.5,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [
+          "US10Y/US02Y +0.24pp over last 5 daily obs (daily, delayed data)"
+        ],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796425199,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.163,
+        "group": "",
+        "kind": "dollar_index",
+        "thr": null,
+        "vol_pct": 0.8958837772397095,
+        "validated": true,
+        "components": {
+          "macro": null,
+          "rates": 0.922,
+          "model": null,
+          "reaction": null,
+          "price": null
+        },
+        "horizon": "24h"
+      }
+    },
+    "NAS100": {
+      "900": {
+        "instrument": "NAS100",
+        "horizon_s": 900,
+        "direction": "NEUTRAL / WAIT",
+        "score": -3.3,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [
+          "US10Y/US02Y +0.24pp over last 5 daily obs (daily, delayed data)"
+        ],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796425199,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.05,
+        "group": "",
+        "kind": "index",
+        "thr": null,
+        "vol_pct": 0.8547579298831386,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "rates": -0.461,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null
+        },
+        "horizon": "15m"
+      },
+      "3600": {
+        "instrument": "NAS100",
+        "horizon_s": 3600,
+        "direction": "NEUTRAL / WAIT",
+        "score": -6.6,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [
+          "US10Y/US02Y +0.24pp over last 5 daily obs (daily, delayed data)"
+        ],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796425199,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.1,
+        "group": "",
+        "kind": "index",
+        "thr": null,
+        "vol_pct": 0.8547579298831386,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "rates": -0.461,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null
+        },
+        "horizon": "1h"
+      },
+      "14400": {
+        "instrument": "NAS100",
+        "horizon_s": 14400,
+        "direction": "NEUTRAL / WAIT",
+        "score": -7.9,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [
+          "US10Y/US02Y +0.24pp over last 5 daily obs (daily, delayed data)"
+        ],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796425199,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.12,
+        "group": "",
+        "kind": "index",
+        "thr": null,
+        "vol_pct": 0.8547579298831386,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "rates": -0.461,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null
+        },
+        "horizon": "4h"
+      },
+      "86400": {
+        "instrument": "NAS100",
+        "horizon_s": 86400,
+        "direction": "NEUTRAL / WAIT",
+        "score": -9.9,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [
+          "US10Y/US02Y +0.24pp over last 5 daily obs (daily, delayed data)"
+        ],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796425199,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.15,
+        "group": "",
+        "kind": "index",
+        "thr": null,
+        "vol_pct": 0.8547579298831386,
+        "validated": true,
+        "components": {
+          "macro": null,
+          "rates": -0.461,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null
+        },
+        "horizon": "24h"
+      }
+    },
+    "US30": {
+      "900": {
+        "instrument": "US30",
+        "horizon_s": 900,
+        "direction": "NEUTRAL / WAIT",
+        "score": -3.3,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [
+          "US10Y/US02Y +0.24pp over last 5 daily obs (daily, delayed data)"
+        ],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796425198,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.05,
+        "group": "",
+        "kind": "index",
+        "thr": null,
+        "vol_pct": 0.4916247906197655,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "rates": -0.461,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null
+        },
+        "horizon": "15m"
+      },
+      "3600": {
+        "instrument": "US30",
+        "horizon_s": 3600,
+        "direction": "NEUTRAL / WAIT",
+        "score": -6.6,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [
+          "US10Y/US02Y +0.24pp over last 5 daily obs (daily, delayed data)"
+        ],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796425198,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.1,
+        "group": "",
+        "kind": "index",
+        "thr": null,
+        "vol_pct": 0.4916247906197655,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "rates": -0.461,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null
+        },
+        "horizon": "1h"
+      },
+      "14400": {
+        "instrument": "US30",
+        "horizon_s": 14400,
+        "direction": "NEUTRAL / WAIT",
+        "score": -7.9,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [
+          "US10Y/US02Y +0.24pp over last 5 daily obs (daily, delayed data)"
+        ],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796425198,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.12,
+        "group": "",
+        "kind": "index",
+        "thr": null,
+        "vol_pct": 0.4916247906197655,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "rates": -0.461,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null
+        },
+        "horizon": "4h"
+      },
+      "86400": {
+        "instrument": "US30",
+        "horizon_s": 86400,
+        "direction": "NEUTRAL / WAIT",
+        "score": -9.9,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [
+          "US10Y/US02Y +0.24pp over last 5 daily obs (daily, delayed data)"
+        ],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796425198,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.15,
+        "group": "",
+        "kind": "index",
+        "thr": null,
+        "vol_pct": 0.4916247906197655,
+        "validated": true,
+        "components": {
+          "macro": null,
+          "rates": -0.461,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null
+        },
+        "horizon": "24h"
+      }
+    },
+    "SPX": {
+      "900": {
+        "instrument": "SPX",
+        "horizon_s": 900,
+        "direction": "NEUTRAL / WAIT",
+        "score": -3.3,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [
+          "US10Y/US02Y +0.24pp over last 5 daily obs (daily, delayed data)"
+        ],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796425199,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.05,
+        "group": "",
+        "kind": "index",
+        "thr": null,
+        "vol_pct": 0.8141666666666667,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "rates": -0.461,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null
+        },
+        "horizon": "15m"
+      },
+      "3600": {
+        "instrument": "SPX",
+        "horizon_s": 3600,
+        "direction": "NEUTRAL / WAIT",
+        "score": -6.6,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [
+          "US10Y/US02Y +0.24pp over last 5 daily obs (daily, delayed data)"
+        ],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796425199,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.1,
+        "group": "",
+        "kind": "index",
+        "thr": null,
+        "vol_pct": 0.8141666666666667,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "rates": -0.461,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null
+        },
+        "horizon": "1h"
+      },
+      "14400": {
+        "instrument": "SPX",
+        "horizon_s": 14400,
+        "direction": "NEUTRAL / WAIT",
+        "score": -7.9,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [
+          "US10Y/US02Y +0.24pp over last 5 daily obs (daily, delayed data)"
+        ],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796425199,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.12,
+        "group": "",
+        "kind": "index",
+        "thr": null,
+        "vol_pct": 0.8141666666666667,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "rates": -0.461,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null
+        },
+        "horizon": "4h"
+      },
+      "86400": {
+        "instrument": "SPX",
+        "horizon_s": 86400,
+        "direction": "NEUTRAL / WAIT",
+        "score": -9.9,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [
+          "US10Y/US02Y +0.24pp over last 5 daily obs (daily, delayed data)"
+        ],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796425199,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.15,
+        "group": "",
+        "kind": "index",
+        "thr": null,
+        "vol_pct": 0.8141666666666667,
+        "validated": true,
+        "components": {
+          "macro": null,
+          "rates": -0.461,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null
+        },
+        "horizon": "24h"
+      }
+    },
+    "BTCUSD": {
+      "900": {
+        "instrument": "BTCUSD",
+        "horizon_s": 900,
+        "direction": "STAY AWAY",
+        "score": -18.2,
+        "confidence": "n/a",
+        "status": "STALE",
+        "supporting": [
+          "crypto market: total mcap 24h -14.1%, BTC.D 53.2% (-1.73pp/24h)",
+          "US10Y/US02Y +0.24pp over last 5 daily obs (daily, delayed data)"
+        ],
+        "contradicting": [],
+        "risks": [
+          "price data stale (399 min old)"
+        ],
+        "data_ts": 1796466600,
+        "freshness": "STALE",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.15,
+        "group": "",
+        "kind": "crypto",
+        "thr": null,
+        "vol_pct": 0.9855334538878843,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "rates": -0.553,
+          "risk": null,
+          "cryptomkt": -1.0,
+          "model": null,
+          "reaction": null,
+          "price": null
+        },
+        "horizon": "15m"
+      },
+      "3600": {
+        "instrument": "BTCUSD",
+        "horizon_s": 3600,
+        "direction": "STAY AWAY",
+        "score": -25.4,
+        "confidence": "n/a",
+        "status": "STALE",
+        "supporting": [
+          "crypto market: total mcap 24h -14.1%, BTC.D 53.2% (-1.73pp/24h)",
+          "US10Y/US02Y +0.24pp over last 5 daily obs (daily, delayed data)"
+        ],
+        "contradicting": [],
+        "risks": [
+          "price data stale (399 min old)"
+        ],
+        "data_ts": 1796466600,
+        "freshness": "STALE",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.2,
+        "group": "",
+        "kind": "crypto",
+        "thr": null,
+        "vol_pct": 0.9855334538878843,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "rates": -0.553,
+          "risk": null,
+          "cryptomkt": -1.0,
+          "model": null,
+          "reaction": null,
+          "price": null
+        },
+        "horizon": "1h"
+      },
+      "14400": {
+        "instrument": "BTCUSD",
+        "horizon_s": 14400,
+        "direction": "STAY AWAY",
+        "score": -32.0,
+        "confidence": "n/a",
+        "status": "STALE",
+        "supporting": [
+          "crypto market: total mcap 24h -14.1%, BTC.D 53.2% (-1.73pp/24h)",
+          "US10Y/US02Y +0.24pp over last 5 daily obs (daily, delayed data)"
+        ],
+        "contradicting": [],
+        "risks": [
+          "price data stale (399 min old)"
+        ],
+        "data_ts": 1796466600,
+        "freshness": "STALE",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.26,
+        "group": "",
+        "kind": "crypto",
+        "thr": null,
+        "vol_pct": 0.9855334538878843,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "rates": -0.553,
+          "risk": null,
+          "cryptomkt": -1.0,
+          "model": null,
+          "reaction": null,
+          "price": null
+        },
+        "horizon": "4h"
+      },
+      "86400": {
+        "instrument": "BTCUSD",
+        "horizon_s": 86400,
+        "direction": "STAY AWAY",
+        "score": -36.5,
+        "confidence": "n/a",
+        "status": "STALE",
+        "supporting": [
+          "crypto market: total mcap 24h -14.1%, BTC.D 53.2% (-1.73pp/24h)",
+          "US10Y/US02Y +0.24pp over last 5 daily obs (daily, delayed data)"
+        ],
+        "contradicting": [],
+        "risks": [
+          "price data stale (399 min old)"
+        ],
+        "data_ts": 1796466600,
+        "freshness": "STALE",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.3,
+        "group": "",
+        "kind": "crypto",
+        "thr": null,
+        "vol_pct": 0.9855334538878843,
+        "validated": true,
+        "components": {
+          "macro": null,
+          "rates": -0.553,
+          "risk": null,
+          "cryptomkt": -1.0,
+          "model": null,
+          "reaction": null,
+          "price": null
+        },
+        "horizon": "24h"
+      }
+    },
+    "ETHUSD": {
+      "900": {
+        "instrument": "ETHUSD",
+        "horizon_s": 900,
+        "direction": "STAY AWAY",
+        "score": -15.4,
+        "confidence": "n/a",
+        "status": "STALE",
+        "supporting": [
+          "crypto market: total mcap 24h -14.1%, BTC.D 53.2% (-1.73pp/24h); BTC dominance -1.73pp/24h",
+          "US10Y/US02Y +0.24pp over last 5 daily obs (daily, delayed data)"
+        ],
+        "contradicting": [],
+        "risks": [
+          "price data stale (399 min old)"
+        ],
+        "data_ts": 1796466600,
+        "freshness": "STALE",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.15,
+        "group": "",
+        "kind": "crypto",
+        "thr": null,
+        "vol_pct": 0.9939722724532851,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "rates": -0.553,
+          "risk": null,
+          "cryptomkt": -0.8,
+          "model": null,
+          "reaction": null,
+          "price": null
+        },
+        "horizon": "15m"
+      },
+      "3600": {
+        "instrument": "ETHUSD",
+        "horizon_s": 3600,
+        "direction": "STAY AWAY",
+        "score": -21.1,
+        "confidence": "n/a",
+        "status": "STALE",
+        "supporting": [
+          "crypto market: total mcap 24h -14.1%, BTC.D 53.2% (-1.73pp/24h); BTC dominance -1.73pp/24h",
+          "US10Y/US02Y +0.24pp over last 5 daily obs (daily, delayed data)"
+        ],
+        "contradicting": [],
+        "risks": [
+          "price data stale (399 min old)"
+        ],
+        "data_ts": 1796466600,
+        "freshness": "STALE",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.2,
+        "group": "",
+        "kind": "crypto",
+        "thr": null,
+        "vol_pct": 0.9939722724532851,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "rates": -0.553,
+          "risk": null,
+          "cryptomkt": -0.8,
+          "model": null,
+          "reaction": null,
+          "price": null
+        },
+        "horizon": "1h"
+      },
+      "14400": {
+        "instrument": "ETHUSD",
+        "horizon_s": 14400,
+        "direction": "STAY AWAY",
+        "score": -26.9,
+        "confidence": "n/a",
+        "status": "STALE",
+        "supporting": [
+          "crypto market: total mcap 24h -14.1%, BTC.D 53.2% (-1.73pp/24h); BTC dominance -1.73pp/24h",
+          "US10Y/US02Y +0.24pp over last 5 daily obs (daily, delayed data)"
+        ],
+        "contradicting": [],
+        "risks": [
+          "price data stale (399 min old)"
+        ],
+        "data_ts": 1796466600,
+        "freshness": "STALE",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.26,
+        "group": "",
+        "kind": "crypto",
+        "thr": null,
+        "vol_pct": 0.9939722724532851,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "rates": -0.553,
+          "risk": null,
+          "cryptomkt": -0.8,
+          "model": null,
+          "reaction": null,
+          "price": null
+        },
+        "horizon": "4h"
+      },
+      "86400": {
+        "instrument": "ETHUSD",
+        "horizon_s": 86400,
+        "direction": "STAY AWAY",
+        "score": -30.8,
+        "confidence": "n/a",
+        "status": "STALE",
+        "supporting": [
+          "crypto market: total mcap 24h -14.1%, BTC.D 53.2% (-1.73pp/24h); BTC dominance -1.73pp/24h",
+          "US10Y/US02Y +0.24pp over last 5 daily obs (daily, delayed data)"
+        ],
+        "contradicting": [],
+        "risks": [
+          "price data stale (399 min old)"
+        ],
+        "data_ts": 1796466600,
+        "freshness": "STALE",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.3,
+        "group": "",
+        "kind": "crypto",
+        "thr": null,
+        "vol_pct": 0.9939722724532851,
+        "validated": true,
+        "components": {
+          "macro": null,
+          "rates": -0.553,
+          "risk": null,
+          "cryptomkt": -0.8,
+          "model": null,
+          "reaction": null,
+          "price": null
+        },
+        "horizon": "24h"
+      }
+    },
+    "BNBUSD": {
+      "900": {
+        "instrument": "BNBUSD",
+        "horizon_s": 900,
+        "direction": "STAY AWAY",
+        "score": -15.4,
+        "confidence": "n/a",
+        "status": "STALE",
+        "supporting": [
+          "crypto market: total mcap 24h -14.1%, BTC.D 53.2% (-1.73pp/24h); BTC dominance -1.73pp/24h",
+          "US10Y/US02Y +0.24pp over last 5 daily obs (daily, delayed data)"
+        ],
+        "contradicting": [],
+        "risks": [
+          "price data stale (399 min old)"
+        ],
+        "data_ts": 1796466600,
+        "freshness": "STALE",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.15,
+        "group": "",
+        "kind": "crypto",
+        "thr": null,
+        "vol_pct": 1.0,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "rates": -0.553,
+          "risk": null,
+          "cryptomkt": -0.8,
+          "model": null,
+          "reaction": null,
+          "price": null
+        },
+        "horizon": "15m"
+      },
+      "3600": {
+        "instrument": "BNBUSD",
+        "horizon_s": 3600,
+        "direction": "STAY AWAY",
+        "score": -21.1,
+        "confidence": "n/a",
+        "status": "STALE",
+        "supporting": [
+          "crypto market: total mcap 24h -14.1%, BTC.D 53.2% (-1.73pp/24h); BTC dominance -1.73pp/24h",
+          "US10Y/US02Y +0.24pp over last 5 daily obs (daily, delayed data)"
+        ],
+        "contradicting": [],
+        "risks": [
+          "price data stale (399 min old)"
+        ],
+        "data_ts": 1796466600,
+        "freshness": "STALE",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.2,
+        "group": "",
+        "kind": "crypto",
+        "thr": null,
+        "vol_pct": 1.0,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "rates": -0.553,
+          "risk": null,
+          "cryptomkt": -0.8,
+          "model": null,
+          "reaction": null,
+          "price": null
+        },
+        "horizon": "1h"
+      },
+      "14400": {
+        "instrument": "BNBUSD",
+        "horizon_s": 14400,
+        "direction": "STAY AWAY",
+        "score": -26.9,
+        "confidence": "n/a",
+        "status": "STALE",
+        "supporting": [
+          "crypto market: total mcap 24h -14.1%, BTC.D 53.2% (-1.73pp/24h); BTC dominance -1.73pp/24h",
+          "US10Y/US02Y +0.24pp over last 5 daily obs (daily, delayed data)"
+        ],
+        "contradicting": [],
+        "risks": [
+          "price data stale (399 min old)"
+        ],
+        "data_ts": 1796466600,
+        "freshness": "STALE",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.26,
+        "group": "",
+        "kind": "crypto",
+        "thr": null,
+        "vol_pct": 1.0,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "rates": -0.553,
+          "risk": null,
+          "cryptomkt": -0.8,
+          "model": null,
+          "reaction": null,
+          "price": null
+        },
+        "horizon": "4h"
+      },
+      "86400": {
+        "instrument": "BNBUSD",
+        "horizon_s": 86400,
+        "direction": "STAY AWAY",
+        "score": -30.8,
+        "confidence": "n/a",
+        "status": "STALE",
+        "supporting": [
+          "crypto market: total mcap 24h -14.1%, BTC.D 53.2% (-1.73pp/24h); BTC dominance -1.73pp/24h",
+          "US10Y/US02Y +0.24pp over last 5 daily obs (daily, delayed data)"
+        ],
+        "contradicting": [],
+        "risks": [
+          "price data stale (399 min old)"
+        ],
+        "data_ts": 1796466600,
+        "freshness": "STALE",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.3,
+        "group": "",
+        "kind": "crypto",
+        "thr": null,
+        "vol_pct": 1.0,
+        "validated": true,
+        "components": {
+          "macro": null,
+          "rates": -0.553,
+          "risk": null,
+          "cryptomkt": -0.8,
+          "model": null,
+          "reaction": null,
+          "price": null
+        },
+        "horizon": "24h"
+      }
+    },
+    "SOLUSD": {
+      "900": {
+        "instrument": "SOLUSD",
+        "horizon_s": 900,
+        "direction": "STAY AWAY",
+        "score": -15.4,
+        "confidence": "n/a",
+        "status": "STALE",
+        "supporting": [
+          "crypto market: total mcap 24h -14.1%, BTC.D 53.2% (-1.73pp/24h); BTC dominance -1.73pp/24h",
+          "US10Y/US02Y +0.24pp over last 5 daily obs (daily, delayed data)"
+        ],
+        "contradicting": [],
+        "risks": [
+          "price data stale (399 min old)"
+        ],
+        "data_ts": 1796466600,
+        "freshness": "STALE",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.15,
+        "group": "",
+        "kind": "crypto",
+        "thr": null,
+        "vol_pct": 0.9993972272453285,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "rates": -0.553,
+          "risk": null,
+          "cryptomkt": -0.8,
+          "model": null,
+          "reaction": null,
+          "price": null
+        },
+        "horizon": "15m"
+      },
+      "3600": {
+        "instrument": "SOLUSD",
+        "horizon_s": 3600,
+        "direction": "STAY AWAY",
+        "score": -21.1,
+        "confidence": "n/a",
+        "status": "STALE",
+        "supporting": [
+          "crypto market: total mcap 24h -14.1%, BTC.D 53.2% (-1.73pp/24h); BTC dominance -1.73pp/24h",
+          "US10Y/US02Y +0.24pp over last 5 daily obs (daily, delayed data)"
+        ],
+        "contradicting": [],
+        "risks": [
+          "price data stale (399 min old)"
+        ],
+        "data_ts": 1796466600,
+        "freshness": "STALE",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.2,
+        "group": "",
+        "kind": "crypto",
+        "thr": null,
+        "vol_pct": 0.9993972272453285,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "rates": -0.553,
+          "risk": null,
+          "cryptomkt": -0.8,
+          "model": null,
+          "reaction": null,
+          "price": null
+        },
+        "horizon": "1h"
+      },
+      "14400": {
+        "instrument": "SOLUSD",
+        "horizon_s": 14400,
+        "direction": "STAY AWAY",
+        "score": -26.9,
+        "confidence": "n/a",
+        "status": "STALE",
+        "supporting": [
+          "crypto market: total mcap 24h -14.1%, BTC.D 53.2% (-1.73pp/24h); BTC dominance -1.73pp/24h",
+          "US10Y/US02Y +0.24pp over last 5 daily obs (daily, delayed data)"
+        ],
+        "contradicting": [],
+        "risks": [
+          "price data stale (399 min old)"
+        ],
+        "data_ts": 1796466600,
+        "freshness": "STALE",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.26,
+        "group": "",
+        "kind": "crypto",
+        "thr": null,
+        "vol_pct": 0.9993972272453285,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "rates": -0.553,
+          "risk": null,
+          "cryptomkt": -0.8,
+          "model": null,
+          "reaction": null,
+          "price": null
+        },
+        "horizon": "4h"
+      },
+      "86400": {
+        "instrument": "SOLUSD",
+        "horizon_s": 86400,
+        "direction": "STAY AWAY",
+        "score": -30.8,
+        "confidence": "n/a",
+        "status": "STALE",
+        "supporting": [
+          "crypto market: total mcap 24h -14.1%, BTC.D 53.2% (-1.73pp/24h); BTC dominance -1.73pp/24h",
+          "US10Y/US02Y +0.24pp over last 5 daily obs (daily, delayed data)"
+        ],
+        "contradicting": [],
+        "risks": [
+          "price data stale (399 min old)"
+        ],
+        "data_ts": 1796466600,
+        "freshness": "STALE",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.3,
+        "group": "",
+        "kind": "crypto",
+        "thr": null,
+        "vol_pct": 0.9993972272453285,
+        "validated": true,
+        "components": {
+          "macro": null,
+          "rates": -0.553,
+          "risk": null,
+          "cryptomkt": -0.8,
+          "model": null,
+          "reaction": null,
+          "price": null
+        },
+        "horizon": "24h"
+      }
+    },
+    "XRPUSD": {
+      "900": {
+        "instrument": "XRPUSD",
+        "horizon_s": 900,
+        "direction": "STAY AWAY",
+        "score": -15.4,
+        "confidence": "n/a",
+        "status": "STALE",
+        "supporting": [
+          "crypto market: total mcap 24h -14.1%, BTC.D 53.2% (-1.73pp/24h); BTC dominance -1.73pp/24h",
+          "US10Y/US02Y +0.24pp over last 5 daily obs (daily, delayed data)"
+        ],
+        "contradicting": [],
+        "risks": [
+          "price data stale (399 min old)"
+        ],
+        "data_ts": 1796466600,
+        "freshness": "STALE",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.15,
+        "group": "",
+        "kind": "crypto",
+        "thr": null,
+        "vol_pct": 0.9981916817359855,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "rates": -0.553,
+          "risk": null,
+          "cryptomkt": -0.8,
+          "model": null,
+          "reaction": null,
+          "price": null
+        },
+        "horizon": "15m"
+      },
+      "3600": {
+        "instrument": "XRPUSD",
+        "horizon_s": 3600,
+        "direction": "STAY AWAY",
+        "score": -21.1,
+        "confidence": "n/a",
+        "status": "STALE",
+        "supporting": [
+          "crypto market: total mcap 24h -14.1%, BTC.D 53.2% (-1.73pp/24h); BTC dominance -1.73pp/24h",
+          "US10Y/US02Y +0.24pp over last 5 daily obs (daily, delayed data)"
+        ],
+        "contradicting": [],
+        "risks": [
+          "price data stale (399 min old)"
+        ],
+        "data_ts": 1796466600,
+        "freshness": "STALE",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.2,
+        "group": "",
+        "kind": "crypto",
+        "thr": null,
+        "vol_pct": 0.9981916817359855,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "rates": -0.553,
+          "risk": null,
+          "cryptomkt": -0.8,
+          "model": null,
+          "reaction": null,
+          "price": null
+        },
+        "horizon": "1h"
+      },
+      "14400": {
+        "instrument": "XRPUSD",
+        "horizon_s": 14400,
+        "direction": "STAY AWAY",
+        "score": -26.9,
+        "confidence": "n/a",
+        "status": "STALE",
+        "supporting": [
+          "crypto market: total mcap 24h -14.1%, BTC.D 53.2% (-1.73pp/24h); BTC dominance -1.73pp/24h",
+          "US10Y/US02Y +0.24pp over last 5 daily obs (daily, delayed data)"
+        ],
+        "contradicting": [],
+        "risks": [
+          "price data stale (399 min old)"
+        ],
+        "data_ts": 1796466600,
+        "freshness": "STALE",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.26,
+        "group": "",
+        "kind": "crypto",
+        "thr": null,
+        "vol_pct": 0.9981916817359855,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "rates": -0.553,
+          "risk": null,
+          "cryptomkt": -0.8,
+          "model": null,
+          "reaction": null,
+          "price": null
+        },
+        "horizon": "4h"
+      },
+      "86400": {
+        "instrument": "XRPUSD",
+        "horizon_s": 86400,
+        "direction": "STAY AWAY",
+        "score": -30.8,
+        "confidence": "n/a",
+        "status": "STALE",
+        "supporting": [
+          "crypto market: total mcap 24h -14.1%, BTC.D 53.2% (-1.73pp/24h); BTC dominance -1.73pp/24h",
+          "US10Y/US02Y +0.24pp over last 5 daily obs (daily, delayed data)"
+        ],
+        "contradicting": [],
+        "risks": [
+          "price data stale (399 min old)"
+        ],
+        "data_ts": 1796466600,
+        "freshness": "STALE",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.3,
+        "group": "",
+        "kind": "crypto",
+        "thr": null,
+        "vol_pct": 0.9981916817359855,
+        "validated": true,
+        "components": {
+          "macro": null,
+          "rates": -0.553,
+          "risk": null,
+          "cryptomkt": -0.8,
+          "model": null,
+          "reaction": null,
+          "price": null
+        },
+        "horizon": "24h"
+      }
+    },
+    "EURUSD": {
+      "900": {
+        "instrument": "EURUSD",
+        "horizon_s": 900,
+        "direction": "NEUTRAL / WAIT",
+        "score": -6.6,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [
+          "US10Y/US02Y +0.24pp over last 5 daily obs (daily, delayed data)"
+        ],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796425200,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.05,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.7539454806312769,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "rates": -0.922,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "15m"
+      },
+      "3600": {
+        "instrument": "EURUSD",
+        "horizon_s": 3600,
+        "direction": "NEUTRAL / WAIT",
+        "score": -7.9,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [
+          "US10Y/US02Y +0.24pp over last 5 daily obs (daily, delayed data)"
+        ],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796425200,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.06,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.7539454806312769,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "rates": -0.922,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "1h"
+      },
+      "14400": {
+        "instrument": "EURUSD",
+        "horizon_s": 14400,
+        "direction": "NEUTRAL / WAIT",
+        "score": -10.5,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [
+          "US10Y/US02Y +0.24pp over last 5 daily obs (daily, delayed data)"
+        ],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796425200,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.08,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.7539454806312769,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "rates": -0.922,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "4h"
+      },
+      "86400": {
+        "instrument": "EURUSD",
+        "horizon_s": 86400,
+        "direction": "NEUTRAL / WAIT",
+        "score": -13.2,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [
+          "US10Y/US02Y +0.24pp over last 5 daily obs (daily, delayed data)"
+        ],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796425200,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.1,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.7539454806312769,
+        "validated": true,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "rates": -0.922,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "24h"
+      }
+    },
+    "GBPUSD": {
+      "900": {
+        "instrument": "GBPUSD",
+        "horizon_s": 900,
+        "direction": "NEUTRAL / WAIT",
+        "score": -6.6,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [
+          "US10Y/US02Y +0.24pp over last 5 daily obs (daily, delayed data)"
+        ],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796425200,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.05,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.7698924731182796,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "rates": -0.922,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "15m"
+      },
+      "3600": {
+        "instrument": "GBPUSD",
+        "horizon_s": 3600,
+        "direction": "NEUTRAL / WAIT",
+        "score": -7.9,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [
+          "US10Y/US02Y +0.24pp over last 5 daily obs (daily, delayed data)"
+        ],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796425200,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.06,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.7698924731182796,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "rates": -0.922,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "1h"
+      },
+      "14400": {
+        "instrument": "GBPUSD",
+        "horizon_s": 14400,
+        "direction": "NEUTRAL / WAIT",
+        "score": -10.5,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [
+          "US10Y/US02Y +0.24pp over last 5 daily obs (daily, delayed data)"
+        ],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796425200,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.08,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.7698924731182796,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "rates": -0.922,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "4h"
+      },
+      "86400": {
+        "instrument": "GBPUSD",
+        "horizon_s": 86400,
+        "direction": "NEUTRAL / WAIT",
+        "score": -13.2,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [
+          "US10Y/US02Y +0.24pp over last 5 daily obs (daily, delayed data)"
+        ],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796425200,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.1,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.7698924731182796,
+        "validated": true,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "rates": -0.922,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "24h"
+      }
+    },
+    "USDJPY": {
+      "900": {
+        "instrument": "USDJPY",
+        "horizon_s": 900,
+        "direction": "NEUTRAL / WAIT",
+        "score": 6.6,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [
+          "US10Y/US02Y +0.24pp over last 5 daily obs (daily, delayed data)"
+        ],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796421600,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.05,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.6983441324694024,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "rates": 0.922,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "15m"
+      },
+      "3600": {
+        "instrument": "USDJPY",
+        "horizon_s": 3600,
+        "direction": "NEUTRAL / WAIT",
+        "score": 7.9,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [
+          "US10Y/US02Y +0.24pp over last 5 daily obs (daily, delayed data)"
+        ],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796421600,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.06,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.6983441324694024,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "rates": 0.922,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "1h"
+      },
+      "14400": {
+        "instrument": "USDJPY",
+        "horizon_s": 14400,
+        "direction": "NEUTRAL / WAIT",
+        "score": 10.5,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [
+          "US10Y/US02Y +0.24pp over last 5 daily obs (daily, delayed data)"
+        ],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796421600,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.08,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.6983441324694024,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "rates": 0.922,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "4h"
+      },
+      "86400": {
+        "instrument": "USDJPY",
+        "horizon_s": 86400,
+        "direction": "NEUTRAL / WAIT",
+        "score": 13.2,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [
+          "US10Y/US02Y +0.24pp over last 5 daily obs (daily, delayed data)"
+        ],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796421600,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.1,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.6983441324694024,
+        "validated": true,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "rates": 0.922,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "24h"
+      }
+    },
+    "USDCHF": {
+      "900": {
+        "instrument": "USDCHF",
+        "horizon_s": 900,
+        "direction": "NEUTRAL / WAIT",
+        "score": 6.6,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [
+          "US10Y/US02Y +0.24pp over last 5 daily obs (daily, delayed data)"
+        ],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796421600,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.05,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.7971223021582734,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "rates": 0.922,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "15m"
+      },
+      "3600": {
+        "instrument": "USDCHF",
+        "horizon_s": 3600,
+        "direction": "NEUTRAL / WAIT",
+        "score": 7.9,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [
+          "US10Y/US02Y +0.24pp over last 5 daily obs (daily, delayed data)"
+        ],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796421600,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.06,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.7971223021582734,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "rates": 0.922,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "1h"
+      },
+      "14400": {
+        "instrument": "USDCHF",
+        "horizon_s": 14400,
+        "direction": "NEUTRAL / WAIT",
+        "score": 10.5,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [
+          "US10Y/US02Y +0.24pp over last 5 daily obs (daily, delayed data)"
+        ],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796421600,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.08,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.7971223021582734,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "rates": 0.922,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "4h"
+      },
+      "86400": {
+        "instrument": "USDCHF",
+        "horizon_s": 86400,
+        "direction": "NEUTRAL / WAIT",
+        "score": 13.2,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [
+          "US10Y/US02Y +0.24pp over last 5 daily obs (daily, delayed data)"
+        ],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796421600,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.1,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.7971223021582734,
+        "validated": true,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "rates": 0.922,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "24h"
+      }
+    },
+    "USDCAD": {
+      "900": {
+        "instrument": "USDCAD",
+        "horizon_s": 900,
+        "direction": "NEUTRAL / WAIT",
+        "score": 6.6,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [
+          "US10Y/US02Y +0.24pp over last 5 daily obs (daily, delayed data)"
+        ],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796428800,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.05,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.9985734664764622,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "rates": 0.922,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "15m"
+      },
+      "3600": {
+        "instrument": "USDCAD",
+        "horizon_s": 3600,
+        "direction": "NEUTRAL / WAIT",
+        "score": 7.9,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [
+          "US10Y/US02Y +0.24pp over last 5 daily obs (daily, delayed data)"
+        ],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796428800,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.06,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.9985734664764622,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "rates": 0.922,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "1h"
+      },
+      "14400": {
+        "instrument": "USDCAD",
+        "horizon_s": 14400,
+        "direction": "NEUTRAL / WAIT",
+        "score": 10.5,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [
+          "US10Y/US02Y +0.24pp over last 5 daily obs (daily, delayed data)"
+        ],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796428800,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.08,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.9985734664764622,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "rates": 0.922,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "4h"
+      },
+      "86400": {
+        "instrument": "USDCAD",
+        "horizon_s": 86400,
+        "direction": "NEUTRAL / WAIT",
+        "score": 13.2,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [
+          "US10Y/US02Y +0.24pp over last 5 daily obs (daily, delayed data)"
+        ],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796428800,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.1,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.9985734664764622,
+        "validated": true,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "rates": 0.922,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "24h"
+      }
+    },
+    "AUDUSD": {
+      "900": {
+        "instrument": "AUDUSD",
+        "horizon_s": 900,
+        "direction": "NEUTRAL / WAIT",
+        "score": -6.6,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [
+          "US10Y/US02Y +0.24pp over last 5 daily obs (daily, delayed data)"
+        ],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796428800,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.05,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.9265335235378032,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "rates": -0.922,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "15m"
+      },
+      "3600": {
+        "instrument": "AUDUSD",
+        "horizon_s": 3600,
+        "direction": "NEUTRAL / WAIT",
+        "score": -7.9,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [
+          "US10Y/US02Y +0.24pp over last 5 daily obs (daily, delayed data)"
+        ],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796428800,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.06,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.9265335235378032,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "rates": -0.922,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "1h"
+      },
+      "14400": {
+        "instrument": "AUDUSD",
+        "horizon_s": 14400,
+        "direction": "NEUTRAL / WAIT",
+        "score": -10.5,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [
+          "US10Y/US02Y +0.24pp over last 5 daily obs (daily, delayed data)"
+        ],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796428800,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.08,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.9265335235378032,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "rates": -0.922,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "4h"
+      },
+      "86400": {
+        "instrument": "AUDUSD",
+        "horizon_s": 86400,
+        "direction": "NEUTRAL / WAIT",
+        "score": -13.2,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [
+          "US10Y/US02Y +0.24pp over last 5 daily obs (daily, delayed data)"
+        ],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796428800,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.1,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.9265335235378032,
+        "validated": true,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "rates": -0.922,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "24h"
+      }
+    },
+    "NZDUSD": {
+      "900": {
+        "instrument": "NZDUSD",
+        "horizon_s": 900,
+        "direction": "NEUTRAL / WAIT",
+        "score": -6.6,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [
+          "US10Y/US02Y +0.24pp over last 5 daily obs (daily, delayed data)"
+        ],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796428800,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.05,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.8038516405135521,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "rates": -0.922,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "15m"
+      },
+      "3600": {
+        "instrument": "NZDUSD",
+        "horizon_s": 3600,
+        "direction": "NEUTRAL / WAIT",
+        "score": -7.9,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [
+          "US10Y/US02Y +0.24pp over last 5 daily obs (daily, delayed data)"
+        ],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796428800,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.06,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.8038516405135521,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "rates": -0.922,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "1h"
+      },
+      "14400": {
+        "instrument": "NZDUSD",
+        "horizon_s": 14400,
+        "direction": "NEUTRAL / WAIT",
+        "score": -10.5,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [
+          "US10Y/US02Y +0.24pp over last 5 daily obs (daily, delayed data)"
+        ],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796428800,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.08,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.8038516405135521,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "rates": -0.922,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "4h"
+      },
+      "86400": {
+        "instrument": "NZDUSD",
+        "horizon_s": 86400,
+        "direction": "NEUTRAL / WAIT",
+        "score": -13.2,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [
+          "US10Y/US02Y +0.24pp over last 5 daily obs (daily, delayed data)"
+        ],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796428800,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.1,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.8038516405135521,
+        "validated": true,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "rates": -0.922,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "24h"
+      }
+    },
+    "EURJPY": {
+      "900": {
+        "instrument": "EURJPY",
+        "horizon_s": 900,
+        "direction": "NEUTRAL / WAIT",
+        "score": 0.0,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796425200,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.0,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.37392550143266473,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "15m"
+      },
+      "3600": {
+        "instrument": "EURJPY",
+        "horizon_s": 3600,
+        "direction": "NEUTRAL / WAIT",
+        "score": 0.0,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796425200,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.0,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.37392550143266473,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "1h"
+      },
+      "14400": {
+        "instrument": "EURJPY",
+        "horizon_s": 14400,
+        "direction": "NEUTRAL / WAIT",
+        "score": 0.0,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796425200,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.0,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.37392550143266473,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "4h"
+      },
+      "86400": {
+        "instrument": "EURJPY",
+        "horizon_s": 86400,
+        "direction": "NEUTRAL / WAIT",
+        "score": 0.0,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796425200,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.0,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.37392550143266473,
+        "validated": true,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "24h"
+      }
+    },
+    "GBPJPY": {
+      "900": {
+        "instrument": "GBPJPY",
+        "horizon_s": 900,
+        "direction": "NEUTRAL / WAIT",
+        "score": 0.0,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796425200,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.0,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.4663323782234957,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "15m"
+      },
+      "3600": {
+        "instrument": "GBPJPY",
+        "horizon_s": 3600,
+        "direction": "NEUTRAL / WAIT",
+        "score": 0.0,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796425200,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.0,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.4663323782234957,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "1h"
+      },
+      "14400": {
+        "instrument": "GBPJPY",
+        "horizon_s": 14400,
+        "direction": "NEUTRAL / WAIT",
+        "score": 0.0,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796425200,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.0,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.4663323782234957,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "4h"
+      },
+      "86400": {
+        "instrument": "GBPJPY",
+        "horizon_s": 86400,
+        "direction": "NEUTRAL / WAIT",
+        "score": 0.0,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796425200,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.0,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.4663323782234957,
+        "validated": true,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "24h"
+      }
+    },
+    "EURGBP": {
+      "900": {
+        "instrument": "EURGBP",
+        "horizon_s": 900,
+        "direction": "NEUTRAL / WAIT",
+        "score": 0.0,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796425200,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.0,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.8831541218637993,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "15m"
+      },
+      "3600": {
+        "instrument": "EURGBP",
+        "horizon_s": 3600,
+        "direction": "NEUTRAL / WAIT",
+        "score": 0.0,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796425200,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.0,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.8831541218637993,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "1h"
+      },
+      "14400": {
+        "instrument": "EURGBP",
+        "horizon_s": 14400,
+        "direction": "NEUTRAL / WAIT",
+        "score": 0.0,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796425200,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.0,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.8831541218637993,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "4h"
+      },
+      "86400": {
+        "instrument": "EURGBP",
+        "horizon_s": 86400,
+        "direction": "NEUTRAL / WAIT",
+        "score": 0.0,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796425200,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.0,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.8831541218637993,
+        "validated": true,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "24h"
+      }
+    },
+    "EURCHF": {
+      "900": {
+        "instrument": "EURCHF",
+        "horizon_s": 900,
+        "direction": "NEUTRAL / WAIT",
+        "score": 0.0,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796425200,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.0,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.4738351254480287,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "15m"
+      },
+      "3600": {
+        "instrument": "EURCHF",
+        "horizon_s": 3600,
+        "direction": "NEUTRAL / WAIT",
+        "score": 0.0,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796425200,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.0,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.4738351254480287,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "1h"
+      },
+      "14400": {
+        "instrument": "EURCHF",
+        "horizon_s": 14400,
+        "direction": "NEUTRAL / WAIT",
+        "score": 0.0,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796425200,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.0,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.4738351254480287,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "4h"
+      },
+      "86400": {
+        "instrument": "EURCHF",
+        "horizon_s": 86400,
+        "direction": "NEUTRAL / WAIT",
+        "score": 0.0,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796425200,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.0,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.4738351254480287,
+        "validated": true,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "24h"
+      }
+    },
+    "EURCAD": {
+      "900": {
+        "instrument": "EURCAD",
+        "horizon_s": 900,
+        "direction": "NEUTRAL / WAIT",
+        "score": 0.0,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796425200,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.0,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.9013581129378128,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "15m"
+      },
+      "3600": {
+        "instrument": "EURCAD",
+        "horizon_s": 3600,
+        "direction": "NEUTRAL / WAIT",
+        "score": 0.0,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796425200,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.0,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.9013581129378128,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "1h"
+      },
+      "14400": {
+        "instrument": "EURCAD",
+        "horizon_s": 14400,
+        "direction": "NEUTRAL / WAIT",
+        "score": 0.0,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796425200,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.0,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.9013581129378128,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "4h"
+      },
+      "86400": {
+        "instrument": "EURCAD",
+        "horizon_s": 86400,
+        "direction": "NEUTRAL / WAIT",
+        "score": 0.0,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796425200,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.0,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.9013581129378128,
+        "validated": true,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "24h"
+      }
+    },
+    "GBPCAD": {
+      "900": {
+        "instrument": "GBPCAD",
+        "horizon_s": 900,
+        "direction": "NEUTRAL / WAIT",
+        "score": 0.0,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796428800,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.0,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.9978601997146933,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "15m"
+      },
+      "3600": {
+        "instrument": "GBPCAD",
+        "horizon_s": 3600,
+        "direction": "NEUTRAL / WAIT",
+        "score": 0.0,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796428800,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.0,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.9978601997146933,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "1h"
+      },
+      "14400": {
+        "instrument": "GBPCAD",
+        "horizon_s": 14400,
+        "direction": "NEUTRAL / WAIT",
+        "score": 0.0,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796428800,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.0,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.9978601997146933,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "4h"
+      },
+      "86400": {
+        "instrument": "GBPCAD",
+        "horizon_s": 86400,
+        "direction": "NEUTRAL / WAIT",
+        "score": 0.0,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796428800,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.0,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.9978601997146933,
+        "validated": true,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "24h"
+      }
+    },
+    "GBPCHF": {
+      "900": {
+        "instrument": "GBPCHF",
+        "horizon_s": 900,
+        "direction": "NEUTRAL / WAIT",
+        "score": 0.0,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796425200,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.0,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.5718370264474625,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "15m"
+      },
+      "3600": {
+        "instrument": "GBPCHF",
+        "horizon_s": 3600,
+        "direction": "NEUTRAL / WAIT",
+        "score": 0.0,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796425200,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.0,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.5718370264474625,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "1h"
+      },
+      "14400": {
+        "instrument": "GBPCHF",
+        "horizon_s": 14400,
+        "direction": "NEUTRAL / WAIT",
+        "score": 0.0,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796425200,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.0,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.5718370264474625,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "4h"
+      },
+      "86400": {
+        "instrument": "GBPCHF",
+        "horizon_s": 86400,
+        "direction": "NEUTRAL / WAIT",
+        "score": 0.0,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796425200,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.0,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.5718370264474625,
+        "validated": true,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "24h"
+      }
+    },
+    "GBPAUD": {
+      "900": {
+        "instrument": "GBPAUD",
+        "horizon_s": 900,
+        "direction": "NEUTRAL / WAIT",
+        "score": 0.0,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796428800,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.0,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.8474697077690663,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "15m"
+      },
+      "3600": {
+        "instrument": "GBPAUD",
+        "horizon_s": 3600,
+        "direction": "NEUTRAL / WAIT",
+        "score": 0.0,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796428800,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.0,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.8474697077690663,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "1h"
+      },
+      "14400": {
+        "instrument": "GBPAUD",
+        "horizon_s": 14400,
+        "direction": "NEUTRAL / WAIT",
+        "score": 0.0,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796428800,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.0,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.8474697077690663,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "4h"
+      },
+      "86400": {
+        "instrument": "GBPAUD",
+        "horizon_s": 86400,
+        "direction": "NEUTRAL / WAIT",
+        "score": 0.0,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796428800,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.0,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.8474697077690663,
+        "validated": true,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "24h"
+      }
+    },
+    "GBPNZD": {
+      "900": {
+        "instrument": "GBPNZD",
+        "horizon_s": 900,
+        "direction": "NEUTRAL / WAIT",
+        "score": 0.0,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796428800,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.0,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.6034236804564908,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "15m"
+      },
+      "3600": {
+        "instrument": "GBPNZD",
+        "horizon_s": 3600,
+        "direction": "NEUTRAL / WAIT",
+        "score": 0.0,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796428800,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.0,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.6034236804564908,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "1h"
+      },
+      "14400": {
+        "instrument": "GBPNZD",
+        "horizon_s": 14400,
+        "direction": "NEUTRAL / WAIT",
+        "score": 0.0,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796428800,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.0,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.6034236804564908,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "4h"
+      },
+      "86400": {
+        "instrument": "GBPNZD",
+        "horizon_s": 86400,
+        "direction": "NEUTRAL / WAIT",
+        "score": 0.0,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796428800,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.0,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.6034236804564908,
+        "validated": true,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "24h"
+      }
+    },
+    "AUDJPY": {
+      "900": {
+        "instrument": "AUDJPY",
+        "horizon_s": 900,
+        "direction": "NEUTRAL / WAIT",
+        "score": 0.0,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796425200,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.0,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.9212034383954155,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "15m"
+      },
+      "3600": {
+        "instrument": "AUDJPY",
+        "horizon_s": 3600,
+        "direction": "NEUTRAL / WAIT",
+        "score": 0.0,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796425200,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.0,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.9212034383954155,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "1h"
+      },
+      "14400": {
+        "instrument": "AUDJPY",
+        "horizon_s": 14400,
+        "direction": "NEUTRAL / WAIT",
+        "score": 0.0,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796425200,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.0,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.9212034383954155,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "4h"
+      },
+      "86400": {
+        "instrument": "AUDJPY",
+        "horizon_s": 86400,
+        "direction": "NEUTRAL / WAIT",
+        "score": 0.0,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796425200,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.0,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.9212034383954155,
+        "validated": true,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "24h"
+      }
+    },
+    "AUDCAD": {
+      "900": {
+        "instrument": "AUDCAD",
+        "horizon_s": 900,
+        "direction": "NEUTRAL / WAIT",
+        "score": 0.0,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796428800,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.0,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.9643366619115549,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "15m"
+      },
+      "3600": {
+        "instrument": "AUDCAD",
+        "horizon_s": 3600,
+        "direction": "NEUTRAL / WAIT",
+        "score": 0.0,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796428800,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.0,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.9643366619115549,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "1h"
+      },
+      "14400": {
+        "instrument": "AUDCAD",
+        "horizon_s": 14400,
+        "direction": "NEUTRAL / WAIT",
+        "score": 0.0,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796428800,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.0,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.9643366619115549,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "4h"
+      },
+      "86400": {
+        "instrument": "AUDCAD",
+        "horizon_s": 86400,
+        "direction": "NEUTRAL / WAIT",
+        "score": 0.0,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796428800,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.0,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.9643366619115549,
+        "validated": true,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "24h"
+      }
+    },
+    "AUDNZD": {
+      "900": {
+        "instrument": "AUDNZD",
+        "horizon_s": 900,
+        "direction": "NEUTRAL / WAIT",
+        "score": 0.0,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796428800,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.0,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.6562054208273894,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "15m"
+      },
+      "3600": {
+        "instrument": "AUDNZD",
+        "horizon_s": 3600,
+        "direction": "NEUTRAL / WAIT",
+        "score": 0.0,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796428800,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.0,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.6562054208273894,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "1h"
+      },
+      "14400": {
+        "instrument": "AUDNZD",
+        "horizon_s": 14400,
+        "direction": "NEUTRAL / WAIT",
+        "score": 0.0,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796428800,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.0,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.6562054208273894,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "4h"
+      },
+      "86400": {
+        "instrument": "AUDNZD",
+        "horizon_s": 86400,
+        "direction": "NEUTRAL / WAIT",
+        "score": 0.0,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796428800,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.0,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.6562054208273894,
+        "validated": true,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "24h"
+      }
+    },
+    "AUDCHF": {
+      "900": {
+        "instrument": "AUDCHF",
+        "horizon_s": 900,
+        "direction": "NEUTRAL / WAIT",
+        "score": 0.0,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796425200,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.0,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.8791994281629736,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "15m"
+      },
+      "3600": {
+        "instrument": "AUDCHF",
+        "horizon_s": 3600,
+        "direction": "NEUTRAL / WAIT",
+        "score": 0.0,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796425200,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.0,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.8791994281629736,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "1h"
+      },
+      "14400": {
+        "instrument": "AUDCHF",
+        "horizon_s": 14400,
+        "direction": "NEUTRAL / WAIT",
+        "score": 0.0,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796425200,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.0,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.8791994281629736,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "4h"
+      },
+      "86400": {
+        "instrument": "AUDCHF",
+        "horizon_s": 86400,
+        "direction": "NEUTRAL / WAIT",
+        "score": 0.0,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796425200,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.0,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.8791994281629736,
+        "validated": true,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "24h"
+      }
+    },
+    "NZDJPY": {
+      "900": {
+        "instrument": "NZDJPY",
+        "horizon_s": 900,
+        "direction": "NEUTRAL / WAIT",
+        "score": 0.0,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796425200,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.0,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.7865329512893983,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "15m"
+      },
+      "3600": {
+        "instrument": "NZDJPY",
+        "horizon_s": 3600,
+        "direction": "NEUTRAL / WAIT",
+        "score": 0.0,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796425200,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.0,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.7865329512893983,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "1h"
+      },
+      "14400": {
+        "instrument": "NZDJPY",
+        "horizon_s": 14400,
+        "direction": "NEUTRAL / WAIT",
+        "score": 0.0,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796425200,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.0,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.7865329512893983,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "4h"
+      },
+      "86400": {
+        "instrument": "NZDJPY",
+        "horizon_s": 86400,
+        "direction": "NEUTRAL / WAIT",
+        "score": 0.0,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796425200,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.0,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.7865329512893983,
+        "validated": true,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "24h"
+      }
+    },
+    "NZDCAD": {
+      "900": {
+        "instrument": "NZDCAD",
+        "horizon_s": 900,
+        "direction": "NEUTRAL / WAIT",
+        "score": 0.0,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796428800,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.0,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.8509272467902995,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "15m"
+      },
+      "3600": {
+        "instrument": "NZDCAD",
+        "horizon_s": 3600,
+        "direction": "NEUTRAL / WAIT",
+        "score": 0.0,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796428800,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.0,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.8509272467902995,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "1h"
+      },
+      "14400": {
+        "instrument": "NZDCAD",
+        "horizon_s": 14400,
+        "direction": "NEUTRAL / WAIT",
+        "score": 0.0,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796428800,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.0,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.8509272467902995,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "4h"
+      },
+      "86400": {
+        "instrument": "NZDCAD",
+        "horizon_s": 86400,
+        "direction": "NEUTRAL / WAIT",
+        "score": 0.0,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796428800,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.0,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.8509272467902995,
+        "validated": true,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "24h"
+      }
+    },
+    "NZDCHF": {
+      "900": {
+        "instrument": "NZDCHF",
+        "horizon_s": 900,
+        "direction": "NEUTRAL / WAIT",
+        "score": 0.0,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796425200,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.0,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.7214285714285714,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "15m"
+      },
+      "3600": {
+        "instrument": "NZDCHF",
+        "horizon_s": 3600,
+        "direction": "NEUTRAL / WAIT",
+        "score": 0.0,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796425200,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.0,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.7214285714285714,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "1h"
+      },
+      "14400": {
+        "instrument": "NZDCHF",
+        "horizon_s": 14400,
+        "direction": "NEUTRAL / WAIT",
+        "score": 0.0,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796425200,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.0,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.7214285714285714,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "4h"
+      },
+      "86400": {
+        "instrument": "NZDCHF",
+        "horizon_s": 86400,
+        "direction": "NEUTRAL / WAIT",
+        "score": 0.0,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796425200,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.0,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.7214285714285714,
+        "validated": true,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "24h"
+      }
+    },
+    "CADJPY": {
+      "900": {
+        "instrument": "CADJPY",
+        "horizon_s": 900,
+        "direction": "NEUTRAL / WAIT",
+        "score": 0.0,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796425200,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.0,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.7306590257879656,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "15m"
+      },
+      "3600": {
+        "instrument": "CADJPY",
+        "horizon_s": 3600,
+        "direction": "NEUTRAL / WAIT",
+        "score": 0.0,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796425200,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.0,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.7306590257879656,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "1h"
+      },
+      "14400": {
+        "instrument": "CADJPY",
+        "horizon_s": 14400,
+        "direction": "NEUTRAL / WAIT",
+        "score": 0.0,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796425200,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.0,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.7306590257879656,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "4h"
+      },
+      "86400": {
+        "instrument": "CADJPY",
+        "horizon_s": 86400,
+        "direction": "NEUTRAL / WAIT",
+        "score": 0.0,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796425200,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.0,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.7306590257879656,
+        "validated": true,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "24h"
+      }
+    },
+    "CADCHF": {
+      "900": {
+        "instrument": "CADCHF",
+        "horizon_s": 900,
+        "direction": "NEUTRAL / WAIT",
+        "score": 0.0,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796428800,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.0,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.7444682369735903,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "15m"
+      },
+      "3600": {
+        "instrument": "CADCHF",
+        "horizon_s": 3600,
+        "direction": "NEUTRAL / WAIT",
+        "score": 0.0,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796428800,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.0,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.7444682369735903,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "1h"
+      },
+      "14400": {
+        "instrument": "CADCHF",
+        "horizon_s": 14400,
+        "direction": "NEUTRAL / WAIT",
+        "score": 0.0,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796428800,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.0,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.7444682369735903,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "4h"
+      },
+      "86400": {
+        "instrument": "CADCHF",
+        "horizon_s": 86400,
+        "direction": "NEUTRAL / WAIT",
+        "score": 0.0,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796428800,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.0,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.7444682369735903,
+        "validated": true,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "24h"
+      }
+    },
+    "CHFJPY": {
+      "900": {
+        "instrument": "CHFJPY",
+        "horizon_s": 900,
+        "direction": "NEUTRAL / WAIT",
+        "score": 0.0,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796425200,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.0,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.06738351254480286,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "15m"
+      },
+      "3600": {
+        "instrument": "CHFJPY",
+        "horizon_s": 3600,
+        "direction": "NEUTRAL / WAIT",
+        "score": 0.0,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796425200,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.0,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.06738351254480286,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "1h"
+      },
+      "14400": {
+        "instrument": "CHFJPY",
+        "horizon_s": 14400,
+        "direction": "NEUTRAL / WAIT",
+        "score": 0.0,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796425200,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.0,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.06738351254480286,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "4h"
+      },
+      "86400": {
+        "instrument": "CHFJPY",
+        "horizon_s": 86400,
+        "direction": "NEUTRAL / WAIT",
+        "score": 0.0,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796425200,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.0,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.06738351254480286,
+        "validated": true,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "24h"
+      }
+    },
+    "EURAUD": {
+      "900": {
+        "instrument": "EURAUD",
+        "horizon_s": 900,
+        "direction": "NEUTRAL / WAIT",
+        "score": 0.0,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796425200,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.0,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.9392423159399571,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "15m"
+      },
+      "3600": {
+        "instrument": "EURAUD",
+        "horizon_s": 3600,
+        "direction": "NEUTRAL / WAIT",
+        "score": 0.0,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796425200,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.0,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.9392423159399571,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "1h"
+      },
+      "14400": {
+        "instrument": "EURAUD",
+        "horizon_s": 14400,
+        "direction": "NEUTRAL / WAIT",
+        "score": 0.0,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796425200,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.0,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.9392423159399571,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "4h"
+      },
+      "86400": {
+        "instrument": "EURAUD",
+        "horizon_s": 86400,
+        "direction": "NEUTRAL / WAIT",
+        "score": 0.0,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796425200,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.0,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.9392423159399571,
+        "validated": true,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "24h"
+      }
+    },
+    "EURNZD": {
+      "900": {
+        "instrument": "EURNZD",
+        "horizon_s": 900,
+        "direction": "NEUTRAL / WAIT",
+        "score": 0.0,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796425200,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.0,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.6814285714285714,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "15m"
+      },
+      "3600": {
+        "instrument": "EURNZD",
+        "horizon_s": 3600,
+        "direction": "NEUTRAL / WAIT",
+        "score": 0.0,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796425200,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.0,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.6814285714285714,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "1h"
+      },
+      "14400": {
+        "instrument": "EURNZD",
+        "horizon_s": 14400,
+        "direction": "NEUTRAL / WAIT",
+        "score": 0.0,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796425200,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.0,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.6814285714285714,
+        "validated": false,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "4h"
+      },
+      "86400": {
+        "instrument": "EURNZD",
+        "horizon_s": 86400,
+        "direction": "NEUTRAL / WAIT",
+        "score": 0.0,
+        "confidence": "n/a",
+        "status": "MARKET CLOSED",
+        "supporting": [],
+        "contradicting": [],
+        "risks": [
+          "market closed (weekly closure); outlook resumes at the open"
+        ],
+        "data_ts": 1796425200,
+        "freshness": "CLOSED",
+        "event": null,
+        "stage": "SCAN",
+        "created_ts": 1796490559,
+        "coverage": 0.0,
+        "group": "",
+        "kind": "forex",
+        "thr": null,
+        "vol_pct": 0.6814285714285714,
+        "validated": true,
+        "components": {
+          "macro": null,
+          "tone": null,
+          "risk": null,
+          "model": null,
+          "reaction": null,
+          "price": null,
+          "strength": null
+        },
+        "horizon": "24h"
+      }
+    }
+  }
+}
