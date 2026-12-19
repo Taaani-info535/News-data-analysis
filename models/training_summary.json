@@ -1,0 +1,253 @@
+{
+  "trained_at": "2026-12-13 18:19 UTC",
+  "reports": {
+    "pre_900": {
+      "stage": "pre",
+      "horizon_s": 900,
+      "n_samples": 1483,
+      "status": "VALIDATED",
+      "reason": "",
+      "model_version": "2026-12-13-n1483",
+      "n_trainval": 1094,
+      "n_test": 389,
+      "test_start": 1796288400,
+      "chosen_model": "random_forest",
+      "candidates": {
+        "logreg": {
+          "oof_brier": 0.8520656415052759,
+          "oof_baseline_brier": 0.6236808296963315,
+          "oof_logloss": 1.5327726303009865,
+          "n_oof": 692
+        },
+        "random_forest": {
+          "oof_brier": 0.6841791568363572,
+          "oof_baseline_brier": 0.6236808296963315,
+          "oof_logloss": 1.1201619378259335,
+          "n_oof": 692
+        },
+        "grad_boosting": {
+          "oof_brier": 0.8174619848917891,
+          "oof_baseline_brier": 0.6236808296963315,
+          "oof_logloss": 1.3975723508411169,
+          "n_oof": 692
+        }
+      },
+      "test": {
+        "brier": 0.5966453180447412,
+        "brier_uncalibrated": 0.6251449882501156,
+        "baseline_brier": 0.6078508021495687,
+        "logloss": 0.9730109413002547,
+        "ece": 0.0321088844887977,
+        "accuracy": 0.4652956298200514,
+        "baseline_accuracy": 0.46272493573264784,
+        "n": 389,
+        "brier_skill": 0.018434596228549927
+      },
+      "importance_top": {
+        "vol_pct": 0.04112829910043666,
+        "importance": 0.03366065272287252,
+        "hour_cos": 0.033477134386119434,
+        "hour_sin": 0.02876104374687986,
+        "z24": 0.0286483783257578,
+        "z1": 0.027800663607617793,
+        "dd24": 0.022991651296251064,
+        "z4": 0.01962879907150868
+      },
+      "columns_n": 68
+    },
+    "pre_3600": {
+      "stage": "pre",
+      "horizon_s": 3600,
+      "n_samples": 1483,
+      "status": "EXPERIMENTAL",
+      "reason": "did not beat prior baseline by required margin and/or calibration error too high on held-out test",
+      "model_version": "2026-12-13-n1483",
+      "n_trainval": 1094,
+      "n_test": 389,
+      "test_start": 1796288400,
+      "chosen_model": "random_forest",
+      "candidates": {
+        "logreg": {
+          "oof_brier": 0.846678001230253,
+          "oof_baseline_brier": 0.664024954130794,
+          "oof_logloss": 1.663085438673565,
+          "n_oof": 692
+        },
+        "random_forest": {
+          "oof_brier": 0.6702796057085176,
+          "oof_baseline_brier": 0.664024954130794,
+          "oof_logloss": 1.102343404123447,
+          "n_oof": 692
+        },
+        "grad_boosting": {
+          "oof_brier": 0.7965929453450142,
+          "oof_baseline_brier": 0.664024954130794,
+          "oof_logloss": 1.3598753718348129,
+          "n_oof": 692
+        }
+      },
+      "test": {
+        "brier": 0.6488221139927534,
+        "brier_uncalibrated": 0.6484191496801854,
+        "baseline_brier": 0.6491963113161254,
+        "logloss": 1.0650795470427283,
+        "ece": 0.06552103435925921,
+        "accuracy": 0.4190231362467866,
+        "baseline_accuracy": 0.42159383033419023,
+        "n": 389,
+        "brier_skill": 0.0005764008772838336
+      },
+      "importance_top": {
+        "vol_pct": 0.04163325385616845,
+        "dd24": 0.036966210688445855,
+        "importance": 0.03566923221431376,
+        "hour_cos": 0.03315246203562764,
+        "z4": 0.03195124758514863,
+        "z24": 0.029186987085011478,
+        "z1": 0.026282163339928055,
+        "vol_ratio": 0.01999958684255454
+      },
+      "columns_n": 68
+    },
+    "pre_14400": {
+      "stage": "pre",
+      "horizon_s": 14400,
+      "n_samples": 1483,
+      "status": "EXPERIMENTAL",
+      "reason": "did not beat prior baseline by required margin and/or calibration error too high on held-out test",
+      "model_version": "2026-12-13-n1483",
+      "n_trainval": 1094,
+      "n_test": 389,
+      "test_start": 1796288400,
+      "chosen_model": "random_forest",
+      "candidates": {
+        "logreg": {
+          "oof_brier": 0.9303674255009307,
+          "oof_baseline_brier": 0.6671385809812197,
+          "oof_logloss": 1.8185464310829804,
+          "n_oof": 692
+        },
+        "random_forest": {
+          "oof_brier": 0.6681830272865208,
+          "oof_baseline_brier": 0.6671385809812197,
+          "oof_logloss": 1.1007612442085997,
+          "n_oof": 692
+        },
+        "grad_boosting": {
+          "oof_brier": 0.7429893820389261,
+          "oof_baseline_brier": 0.6671385809812197,
+          "oof_logloss": 1.2804505024884927,
+          "n_oof": 692
+        }
+      },
+      "test": {
+        "brier": 0.6646123387089743,
+        "brier_uncalibrated": 0.6646498987047316,
+        "baseline_brier": 0.6635726000674333,
+        "logloss": 1.0951148107658972,
+        "ece": 0.0902409127352104,
+        "accuracy": 0.39331619537275064,
+        "baseline_accuracy": 0.39845758354755784,
+        "n": 389,
+        "brier_skill": -0.0015668800089625456
+      },
+      "importance_top": {
+        "vol_pct": 0.053979305207343765,
+        "fcst_vs_prev": 0.03398621157957915,
+        "vol_ratio": 0.03136218894822888,
+        "z24": 0.030753275072793424,
+        "z4": 0.03008076064194402,
+        "hour_cos": 0.02687844695423247,
+        "dd24": 0.023120278306575554,
+        "z1": 0.022805615036716853
+      },
+      "columns_n": 68
+    },
+    "pre_86400": {
+      "stage": "pre",
+      "horizon_s": 86400,
+      "n_samples": 1166,
+      "status": "EXPERIMENTAL",
+      "reason": "did not beat prior baseline by required margin and/or calibration error too high on held-out test",
+      "model_version": "2026-12-13-n1166",
+      "n_trainval": 856,
+      "n_test": 303,
+      "test_start": 1796310000,
+      "chosen_model": "random_forest",
+      "candidates": {
+        "logreg": {
+          "oof_brier": 0.9083434500027902,
+          "oof_baseline_brier": 0.6517421623257122,
+          "oof_logloss": 1.9913362408984798,
+          "n_oof": 489
+        },
+        "random_forest": {
+          "oof_brier": 0.69570574673753,
+          "oof_baseline_brier": 0.6517421623257122,
+          "oof_logloss": 1.1407033751705575,
+          "n_oof": 489
+        },
+        "grad_boosting": {
+          "oof_brier": 0.8509683829564461,
+          "oof_baseline_brier": 0.6517421623257122,
+          "oof_logloss": 1.5018849935742635,
+          "n_oof": 489
+        }
+      },
+      "test": {
+        "brier": 0.6350153912037282,
+        "brier_uncalibrated": 0.6678484257741051,
+        "baseline_brier": 0.6357213779357473,
+        "logloss": 1.0539832436248133,
+        "ece": 0.03712778436476436,
+        "accuracy": 0.49174917491749176,
+        "baseline_accuracy": 0.49174917491749176,
+        "n": 303,
+        "brier_skill": 0.0011105285373783635
+      },
+      "importance_top": {
+        "z24": 0.04085689269620063,
+        "vol_pct": 0.04059343029957848,
+        "z1": 0.03692120467259855,
+        "vol_ratio": 0.034304403080016144,
+        "hour_cos": 0.033322896517970046,
+        "dd24": 0.031771995196076354,
+        "z4": 0.030643351102602596,
+        "hour_sin": 0.01600467404807863
+      },
+      "columns_n": 68
+    },
+    "post_900": {
+      "stage": "post",
+      "horizon_s": 900,
+      "n_samples": 0,
+      "status": "NOT_TRAINED",
+      "reason": "INSUFFICIENT HISTORICAL DATA: 0 labelled samples (need >= 190)",
+      "model_version": "2026-12-13-n0"
+    },
+    "post_3600": {
+      "stage": "post",
+      "horizon_s": 3600,
+      "n_samples": 0,
+      "status": "NOT_TRAINED",
+      "reason": "INSUFFICIENT HISTORICAL DATA: 0 labelled samples (need >= 190)",
+      "model_version": "2026-12-13-n0"
+    },
+    "post_14400": {
+      "stage": "post",
+      "horizon_s": 14400,
+      "n_samples": 0,
+      "status": "NOT_TRAINED",
+      "reason": "INSUFFICIENT HISTORICAL DATA: 0 labelled samples (need >= 190)",
+      "model_version": "2026-12-13-n0"
+    },
+    "post_86400": {
+      "stage": "post",
+      "horizon_s": 86400,
+      "n_samples": 0,
+      "status": "NOT_TRAINED",
+      "reason": "INSUFFICIENT HISTORICAL DATA: 0 labelled samples (need >= 190)",
+      "model_version": "2026-12-13-n0"
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "stage": "pre",
+  "horizon_s": 14400,
+  "n_samples": 1483,
+  "status": "EXPERIMENTAL",
+  "reason": "did not beat prior baseline by required margin and/or calibration error too high on held-out test",
+  "model_version": "2026-12-13-n1483",
+  "n_trainval": 1094,
+  "n_test": 389,
+  "test_start": 1796288400,
+  "chosen_model": "random_forest",
+  "candidates": {
+    "logreg": {
+      "oof_brier": 0.9303674255009307,
+      "oof_baseline_brier": 0.6671385809812197,
+      "oof_logloss": 1.8185464310829804,
+      "n_oof": 692
+    },
+    "random_forest": {
+      "oof_brier": 0.6681830272865208,
+      "oof_baseline_brier": 0.6671385809812197,
+      "oof_logloss": 1.1007612442085997,
+      "n_oof": 692
+    },
+    "grad_boosting": {
+      "oof_brier": 0.7429893820389261,
+      "oof_baseline_brier": 0.6671385809812197,
+      "oof_logloss": 1.2804505024884927,
+      "n_oof": 692
+    }
+  },
+  "test": {
+    "brier": 0.6646123387089743,
+    "brier_uncalibrated": 0.6646498987047316,
+    "baseline_brier": 0.6635726000674333,
+    "logloss": 1.0951148107658972,
+    "ece": 0.0902409127352104,
+    "accuracy": 0.39331619537275064,
+    "baseline_accuracy": 0.39845758354755784,
+    "n": 389,
+    "brier_skill": -0.0015668800089625456
+  },
+  "importance_top": {
+    "vol_pct": 0.053979305207343765,
+    "fcst_vs_prev": 0.03398621157957915,
+    "vol_ratio": 0.03136218894822888,
+    "z24": 0.030753275072793424,
+    "z4": 0.03008076064194402,
+    "hour_cos": 0.02687844695423247,
+    "dd24": 0.023120278306575554,
+    "z1": 0.022805615036716853
+  },
+  "columns_n": 68
+}
