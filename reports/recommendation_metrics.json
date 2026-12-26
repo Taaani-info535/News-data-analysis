@@ -1,0 +1,341 @@
+{
+  "overall": {
+    "n": 1501,
+    "decisive": 957,
+    "sideways_share": 0.3624250499666889,
+    "hits": 610,
+    "hit_rate_decisive": 0.6374085684430512,
+    "hit_ci95": [
+      0.606,
+      0.667
+    ],
+    "mean_gross_bps": 62.104282372575256,
+    "mean_net_bps": 52.493689434533955
+  },
+  "pending": 0,
+  "by_horizon": {
+    "4h": {
+      "n": 497,
+      "decisive": 312,
+      "sideways_share": 0.3722334004024145,
+      "hits": 167,
+      "hit_rate_decisive": 0.5352564102564102,
+      "hit_ci95": [
+        0.48,
+        0.59
+      ],
+      "mean_gross_bps": 23.34186986393291,
+      "mean_net_bps": 15.364002660713592
+    },
+    "1h": {
+      "n": 323,
+      "decisive": 228,
+      "sideways_share": 0.2941176470588235,
+      "hits": 122,
+      "hit_rate_decisive": 0.5350877192982456,
+      "hit_ci95": [
+        0.47,
+        0.599
+      ],
+      "mean_gross_bps": 1.4659166426760022,
+      "mean_net_bps": -9.260089549274463
+    },
+    "24h": {
+      "n": 640,
+      "decisive": 385,
+      "sideways_share": 0.3984375,
+      "hits": 305,
+      "hit_rate_decisive": 0.7922077922077922,
+      "hit_ci95": [
+        0.749,
+        0.83
+      ],
+      "mean_gross_bps": 127.31545016840828,
+      "mean_net_bps": 117.11545016840829
+    },
+    "15m": {
+      "n": 41,
+      "decisive": 32,
+      "sideways_share": 0.2195121951219512,
+      "hits": 16,
+      "hit_rate_decisive": 0.5,
+      "hit_ci95": [
+        0.336,
+        0.664
+      ],
+      "mean_gross_bps": -8.238064987923188,
+      "mean_net_bps": -19.652699134264655
+    }
+  },
+  "by_instrument": {
+    "AUDUSD": {
+      "n": 38,
+      "decisive": 28,
+      "sideways_share": 0.26315789473684215,
+      "hits": 21,
+      "hit_rate_decisive": 0.75,
+      "hit_ci95": [
+        0.566,
+        0.873
+      ],
+      "mean_gross_bps": 16.774303206568383,
+      "mean_net_bps": 15.274303206568383
+    },
+    "BNBUSD": {
+      "n": 186,
+      "decisive": 116,
+      "sideways_share": 0.3763440860215054,
+      "hits": 77,
+      "hit_rate_decisive": 0.6637931034482759,
+      "hit_ci95": [
+        0.574,
+        0.743
+      ],
+      "mean_gross_bps": 74.7617030707498,
+      "mean_net_bps": 62.7617030707498
+    },
+    "BTCUSD": {
+      "n": 215,
+      "decisive": 144,
+      "sideways_share": 0.3302325581395349,
+      "hits": 93,
+      "hit_rate_decisive": 0.6458333333333334,
+      "hit_ci95": [
+        0.565,
+        0.719
+      ],
+      "mean_gross_bps": 67.86656693023723,
+      "mean_net_bps": 57.86656693023723
+    },
+    "DXY": {
+      "n": 64,
+      "decisive": 43,
+      "sideways_share": 0.328125,
+      "hits": 26,
+      "hit_rate_decisive": 0.6046511627906976,
+      "hit_ci95": [
+        0.456,
+        0.736
+      ],
+      "mean_gross_bps": 3.324374634337217,
+      "mean_net_bps": 1.324374634337217
+    },
+    "ETHUSD": {
+      "n": 217,
+      "decisive": 136,
+      "sideways_share": 0.3732718894009217,
+      "hits": 93,
+      "hit_rate_decisive": 0.6838235294117647,
+      "hit_ci95": [
+        0.602,
+        0.756
+      ],
+      "mean_gross_bps": 117.1044511404373,
+      "mean_net_bps": 107.10445114043732
+    },
+    "EURUSD": {
+      "n": 15,
+      "decisive": 7,
+      "sideways_share": 0.5333333333333333,
+      "hits": 4,
+      "hit_rate_decisive": 0.5714285714285714,
+      "hit_ci95": [
+        0.25,
+        0.842
+      ],
+      "mean_gross_bps": 0.43746839664163667,
+      "mean_net_bps": -1.0625316033583638
+    },
+    "GBPUSD": {
+      "n": 6,
+      "decisive": 3,
+      "sideways_share": 0.5,
+      "hits": 1,
+      "hit_rate_decisive": 0.3333333333333333,
+      "hit_ci95": [
+        0.061,
+        0.792
+      ],
+      "mean_gross_bps": -3.0028270088332225,
+      "mean_net_bps": -4.502827008833223
+    },
+    "NAS100": {
+      "n": 67,
+      "decisive": 41,
+      "sideways_share": 0.3880597014925373,
+      "hits": 18,
+      "hit_rate_decisive": 0.43902439024390244,
+      "hit_ci95": [
+        0.299,
+        0.59
+      ],
+      "mean_gross_bps": -1.2496375799573065,
+      "mean_net_bps": -3.2496375799573056
+    },
+    "NZDUSD": {
+      "n": 33,
+      "decisive": 17,
+      "sideways_share": 0.48484848484848486,
+      "hits": 10,
+      "hit_rate_decisive": 0.5882352941176471,
+      "hit_ci95": [
+        0.36,
+        0.784
+      ],
+      "mean_gross_bps": 0.019049381520476385,
+      "mean_net_bps": -1.480950618479523
+    },
+    "SOLUSD": {
+      "n": 241,
+      "decisive": 148,
+      "sideways_share": 0.3858921161825726,
+      "hits": 87,
+      "hit_rate_decisive": 0.5878378378378378,
+      "hit_ci95": [
+        0.507,
+        0.664
+      ],
+      "mean_gross_bps": 56.48044112847874,
+      "mean_net_bps": 41.480441128478745
+    },
+    "SPX": {
+      "n": 45,
+      "decisive": 30,
+      "sideways_share": 0.33333333333333337,
+      "hits": 14,
+      "hit_rate_decisive": 0.4666666666666667,
+      "hit_ci95": [
+        0.302,
+        0.639
+      ],
+      "mean_gross_bps": 17.372825842689675,
+      "mean_net_bps": 15.37282584268968
+    },
+    "US30": {
+      "n": 52,
+      "decisive": 39,
+      "sideways_share": 0.25,
+      "hits": 29,
+      "hit_rate_decisive": 0.7435897435897436,
+      "hit_ci95": [
+        0.589,
+        0.854
+      ],
+      "mean_gross_bps": 40.7906392853594,
+      "mean_net_bps": 38.790639285359404
+    },
+    "USDCAD": {
+      "n": 9,
+      "decisive": 6,
+      "sideways_share": 0.33333333333333337,
+      "hits": 1,
+      "hit_rate_decisive": 0.16666666666666666,
+      "hit_ci95": [
+        0.03,
+        0.564
+      ],
+      "mean_gross_bps": -1.1724511332267844,
+      "mean_net_bps": -2.6724511332267844
+    },
+    "USDCHF": {
+      "n": 12,
+      "decisive": 7,
+      "sideways_share": 0.41666666666666663,
+      "hits": 2,
+      "hit_rate_decisive": 0.2857142857142857,
+      "hit_ci95": [
+        0.082,
+        0.641
+      ],
+      "mean_gross_bps": 0.3290723359304716,
+      "mean_net_bps": -1.1709276640695279
+    },
+    "USDJPY": {
+      "n": 2,
+      "decisive": 2,
+      "sideways_share": 0.0,
+      "hits": 1,
+      "hit_rate_decisive": 0.5,
+      "hit_ci95": [
+        0.095,
+        0.905
+      ],
+      "mean_gross_bps": -1.8489977321514548,
+      "mean_net_bps": -3.3489977321514544
+    },
+    "XAGUSD": {
+      "n": 31,
+      "decisive": 18,
+      "sideways_share": 0.4193548387096774,
+      "hits": 18,
+      "hit_rate_decisive": 1.0,
+      "hit_ci95": [
+        0.824,
+        1.0
+      ],
+      "mean_gross_bps": 152.59221274124744,
+      "mean_net_bps": 146.59221274124738
+    },
+    "XAUUSD": {
+      "n": 48,
+      "decisive": 37,
+      "sideways_share": 0.22916666666666663,
+      "hits": 33,
+      "hit_rate_decisive": 0.8918918918918919,
+      "hit_ci95": [
+        0.753,
+        0.957
+      ],
+      "mean_gross_bps": 97.1775198222565,
+      "mean_net_bps": 94.17751982225649
+    },
+    "XRPUSD": {
+      "n": 220,
+      "decisive": 135,
+      "sideways_share": 0.38636363636363635,
+      "hits": 82,
+      "hit_rate_decisive": 0.6074074074074074,
+      "hit_ci95": [
+        0.523,
+        0.686
+      ],
+      "mean_gross_bps": 57.5226669635698,
+      "mean_net_bps": 42.52266696356978
+    }
+  },
+  "by_score_bucket": {
+    "25-40": {
+      "n": 1169,
+      "decisive": 748,
+      "sideways_share": 0.3601368691189051,
+      "hits": 479,
+      "hit_rate_decisive": 0.6403743315508021,
+      "hit_ci95": [
+        0.605,
+        0.674
+      ],
+      "mean_gross_bps": 58.38961451821115,
+      "mean_net_bps": 49.05129116491772
+    },
+    "40-60": {
+      "n": 332,
+      "decisive": 209,
+      "sideways_share": 0.37048192771084343,
+      "hits": 131,
+      "hit_rate_decisive": 0.6267942583732058,
+      "hit_ci95": [
+        0.559,
+        0.69
+      ],
+      "mean_gross_bps": 75.18394117303205,
+      "mean_net_bps": 64.61466406459832
+    }
+  },
+  "note": "Hit rate is measured on decisive (UP/DOWN) outcomes; SIDEWAYS counts against the preference in n but not in the hit-rate denominator. Recommendations around one event are correlated, so effective samples are fewer than n.",
+  "validation": {
+    "15m": false,
+    "1h": false,
+    "4h": false,
+    "24h": true
+  }
+}
